@@ -1,0 +1,8 @@
+{
+  "name": "finguinee-bot",
+  "version": "1.0.0",
+  "description": "Assistant vocal FinGuinée propulsé par Claude AI",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}
